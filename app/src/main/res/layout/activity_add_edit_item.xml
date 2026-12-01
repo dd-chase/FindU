@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/tvFormHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Report Lost / Found Item"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#1E3A8A" />
+        </LinearLayout>
+
+        <RadioGroup
+            android:id="@+id/rgStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbLost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LOST"
+                android:checked="true"
+                android:layout_marginEnd="16dp" />
+
+            <RadioButton
+                android:id="@+id/rbFound"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FOUND"
+                android:layout_marginEnd="16dp" />
+
+            <RadioButton
+                android:id="@+id/rbClaimed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CLAIMED"
+                android:visibility="gone" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Item Name (e.g., Blue Umbrella)"
+            android:paddingHorizontal="14dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemCategory"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Select Category"
+            android:focusable="false"
+            android:clickable="true"
+            android:drawableEnd="@android:drawable/arrow_down_float"
+            android:paddingHorizontal="14dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemLocation"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Campus Location (e.g., Main Library 2F)"
+            android:paddingHorizontal="14dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Date Lost"
+            android:focusable="false"
+            android:clickable="true"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+            android:paddingHorizontal="14dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Description &amp; distinguishing marks..."
+            android:gravity="top|start"
+            android:padding="14dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSaveItem"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Submit Report"
+            android:backgroundTint="#1E3A8A"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "178663342432",
+    "firebase_url": "https://findu-61e33-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "findu-61e33",
+    "storage_bucket": "findu-61e33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178663342432:android:2224a8409261260d3dde05",
+        "android_client_info": {
+          "package_name": "com.example.findu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvj0Mq674ETcTsIxK_05D81CQDR2e6B0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
